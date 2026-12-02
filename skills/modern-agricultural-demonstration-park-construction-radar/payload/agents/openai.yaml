@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "现代农业示范园建设招投标商机雷达"
+display_name_en: "Modern Agricultural Demonstration Park Construction Radar"
+short_description: "查现代农业示范园智能温室、展示科研用房与EPC总承包建设商机"
+description: "面向建筑与农业设施工程企业及勘察设计监理单位发现现代农业示范园工程建设招投标线索；覆盖现代农业示范园、农业科技示范园、良种繁育与试验示范基地的智能温室、展示区、科普培训与科研用房、示范试验设施、道路管网与配套用房的新建改扩建及EPC总承包、设计施工监理分标；默认查全国近30个自然日第1页，排除单纯种植示范实施、园区运营招商、农资农产品采购、普通产业园与作物示范项目及平台软件单采，分析默认近6个月有限样本。"
+default_prompt: "使用 $modern-agricultural-demonstration-park-construction-radar 查询现代农业示范园建设商机，并保留示范功能、建设内容与规模、工程形态与标段、金额口径、资格条件与配套服务分标的核验状态。"
+examples_zh:
+  - "查全国近30天现代农业示范园和农业科技示范园建设工程项目，先看第1页。"
+  - "查山东、河南、江苏的现代农业示范园智能温室、展示区和科研用房EPC总承包商机。"
+  - "分析近6个月现代农业示范园建设中标线索，说明示范功能、建设内容与金额口径。"
+examples_en:
+  - "Find nationwide modern agricultural demonstration park and agri-tech park construction projects from the past 30 days, starting with page one."
+  - "Find modern agricultural demonstration park smart greenhouse, exhibition zone and research building EPC opportunities in Shandong, Henan and Jiangsu."
+  - "Analyze six months of modern agricultural demonstration park construction awards, stating demonstration function, scope and amount basis."
+interface:
+  display_name: "现代农业示范园建设招投标商机雷达"
+  short_description: "查现代农业示范园智能温室、展示科研用房与EPC总承包建设商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $modern-agricultural-demonstration-park-construction-radar 查询现代农业示范园建设商机。"
